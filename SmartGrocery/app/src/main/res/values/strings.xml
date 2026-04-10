@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="activity_setting_page">Settings</string>
+</resources>
